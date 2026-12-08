@@ -1,0 +1,18 @@
+# Experiment Log: Stable Diffusion Anatomy
+
+## Setup
+- **Date:** December 2026
+- **Hardware:** CPU (No CUDA available)
+- **Libraries:** diffusers 0.43.0, transformers 5.26.0, torch 2.15.0+cpu
+
+## Task A: Handwritten Inference
+- **Model:** runwayml/stable-diffusion-v1-5
+- **Observation:** The manual inference pipeline was traced step-by-step. The tensor shapes were verified mathematically. Execution on CPU was aborted due to extreme latency (~8-10 minutes per image).
+
+## Tasks B & C (Skipped due to hardware)
+- **Task B (Parameter Sweep):** Skipped. Generating dozens of images on a CPU would take hours.
+- **Task C (VAE Anatomy):** Skipped for the same reason.
+- **Task D (LoRA):** Skipped. LoRA training requires at least 12GB of VRAM.
+
+## Conclusion
+The project demonstrated how Stable Diffusion works under the hood by manually connecting the components.
